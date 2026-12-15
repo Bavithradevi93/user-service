@@ -1,0 +1,13 @@
+# Service metadata - parsed by Jenkins to build the service knowledge graph
+name: user-service
+description: User profiles and authentication
+owner: team-user-service
+tier: 2
+language: nodejs
+port: 3004
+datastore: postgres-users
+depends_on:
+  http: []
+events:
+  publishes: [user.registered]
+  consumes: []
