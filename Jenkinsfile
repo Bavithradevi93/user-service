@@ -1,7 +1,6 @@
 pipeline {
   agent any
   options { timestamps() }
-  tools { nodejs 'node-20' } // configure a NodeJS installation named node-20 in Jenkins
   stages {
     stage('Checkout') {
       steps { checkout scm }
